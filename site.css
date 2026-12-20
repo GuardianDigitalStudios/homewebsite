@@ -81,6 +81,7 @@ nav > div{max-width:var(--page);margin:0 auto;padding:var(--s4) var(--s5)}
 .btn.secondary{background:var(--secondary);color:var(--text-on-mint);font-size:var(--t-lg);padding:18px 32px}
 .btn.secondary:hover{background:var(--secondary-hover);color:var(--text-on-mint)}
 .avatar{width:72px;height:72px;border-radius:var(--r-pill);background:var(--blue-100);display:grid;place-items:center;font-weight:800;font-size:var(--t-xl);color:var(--blue-700)}
+@media (min-width:680px){.grid.team{grid-template-columns:repeat(auto-fit,minmax(440px,1fr))}.grid.team .card{grid-template-columns:auto 1fr;column-gap:var(--s5)}.grid.team .avatar{grid-row:span 2}}
 .role{color:var(--blue-600);font-weight:700;font-size:var(--t-sm)}
 
 /* Footer */
